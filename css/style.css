@@ -1635,18 +1635,10 @@ nav ul.active{
 }
 
 .project-image img {
-    width: 100%;
-    max-width: 1000px;
+    width: 80%;
+    max-width: 100%;
     height: auto;
     display: inline-block;
     object-fit: contain;
-    border-radius: 10px;
-}
-
-@media (max-width: 768px) {
-    .project-image img {
-        width: 80%;
-        max-width: 100%;
-        border-radius: 8px;
-    }
+    border-radius: 8px;
 }
