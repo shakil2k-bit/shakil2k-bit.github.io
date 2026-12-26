@@ -229,3 +229,194 @@ body.dark-mode .tools-list li {
 body.dark-mode .features-list li {
     color: var(--muted);
 }
+
+
+/* Step 3 — Individual soft 3D cards across the portfolio.
+   Keeps existing content, links, images and interactions unchanged. */
+
+.logo,
+.logo span {
+    color: var(--brand-blue) !important;
+}
+
+.hero-text,
+.about-text,
+.contact-form {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    padding: clamp(24px, 4vw, 42px);
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08),
+                0 3px 8px rgba(15, 23, 42, 0.04);
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.hero-text:hover,
+.about-text:hover,
+.contact-form:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 18px 38px rgba(37, 99, 235, 0.13),
+                0 5px 12px rgba(15, 23, 42, 0.05);
+}
+
+.services-container {
+    align-items: stretch;
+}
+
+.service-card,
+.portfolio-card,
+.contact-item,
+.skill {
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.07),
+                0 3px 7px rgba(15, 23, 42, 0.035);
+    transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+}
+
+.service-card {
+    width: auto;
+    min-height: 190px;
+    background: var(--surface);
+}
+
+.service-card:hover,
+.portfolio-card:hover,
+.contact-item:hover,
+.skill:hover {
+    transform: translateY(-7px);
+    border-color: rgba(13, 148, 136, 0.55);
+    box-shadow: 0 18px 34px rgba(15, 23, 42, 0.12),
+                0 5px 12px rgba(13, 148, 136, 0.08);
+}
+
+.skills-container {
+    width: min(100%, 1100px);
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.skill {
+    margin: 0;
+    padding: 24px;
+    background: var(--surface);
+}
+
+.skill:hover {
+    background: var(--surface);
+}
+
+.portfolio-container {
+    align-items: stretch;
+}
+
+.portfolio-card {
+    width: auto;
+    display: flex;
+    flex-direction: column;
+    background: var(--surface);
+}
+
+.portfolio-card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.portfolio-card p {
+    flex: 1;
+}
+
+.contact-info {
+    gap: 18px;
+}
+
+.contact-item {
+    background: var(--surface);
+}
+
+.contact-form {
+    width: 60%;
+    margin: 0;
+}
+
+.section-title {
+    letter-spacing: -0.02em;
+}
+
+body.dark-mode .hero-text,
+body.dark-mode .about-text,
+body.dark-mode .contact-form,
+body.dark-mode .service-card,
+body.dark-mode .portfolio-card,
+body.dark-mode .contact-item,
+body.dark-mode .skill {
+    background: var(--surface);
+    border-color: var(--line);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
+}
+
+body.dark-mode .logo,
+body.dark-mode .logo span {
+    color: #F8FAFC !important;
+}
+
+@media (max-width: 992px) {
+    .contact-form {
+        width: 100%;
+    }
+
+    .skills-container {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-text,
+    .about-text,
+    .contact-form {
+        border-radius: 18px;
+        padding: 24px 20px;
+    }
+
+    .skills-container {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .skill {
+        padding: 20px;
+    }
+
+    .service-card,
+    .portfolio-card,
+    .contact-item {
+        border-radius: 18px;
+    }
+
+    .contact-form {
+        margin-top: 8px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hero-text,
+    .about-text,
+    .contact-form,
+    .service-card,
+    .portfolio-card,
+    .contact-item,
+    .skill {
+        transition: none;
+    }
+
+    .hero-text:hover,
+    .about-text:hover,
+    .contact-form:hover,
+    .service-card:hover,
+    .portfolio-card:hover,
+    .contact-item:hover,
+    .skill:hover {
+        transform: none;
+    }
+}
