@@ -1,0 +1,231 @@
+/* Step 2 — Portfolio color theme
+   Visual color update only. Layout, content, images and interactions are unchanged. */
+
+:root {
+    --brand-blue: #2563EB;
+    --brand-blue-dark: #1D4ED8;
+    --brand-teal: #0D9488;
+    --brand-teal-dark: #0F766E;
+    --ink: #0F172A;
+    --muted: #475569;
+    --surface: #FFFFFF;
+    --surface-soft: #F1F5F9;
+    --surface-tint: #EFF6FF;
+    --line: #DCE5F0;
+    --footer-bg: #0F172A;
+    --footer-text: #CBD5E1;
+}
+
+body {
+    background: var(--surface-soft);
+    color: var(--ink);
+}
+
+nav {
+    background: rgba(255, 255, 255, 0.96);
+    border-bottom: 1px solid var(--line);
+}
+
+.logo,
+.hero h2,
+.section-title,
+.about-text h2,
+.service-card h3,
+.contact-item h3,
+.project-title,
+.project-content h2 {
+    color: var(--brand-blue);
+}
+
+.logo span {
+    color: var(--brand-teal);
+}
+
+nav ul li a,
+.hero h1,
+.portfolio-card h3 {
+    color: var(--ink);
+}
+
+nav ul li a:hover,
+nav ul li a.active,
+.footer-links a:hover {
+    color: var(--brand-teal);
+}
+
+.hero {
+    background: linear-gradient(120deg, var(--surface-tint) 0%, var(--surface-soft) 58%, #E6FFFB 100%);
+}
+
+.hero p,
+.about-text p,
+.service-card p,
+.contact-subtitle,
+.portfolio-subtitle,
+.portfolio-card p,
+.project-content p {
+    color: var(--muted);
+}
+
+.btn-primary,
+.project-btn,
+.social-icons a,
+.theme-toggle {
+    background: var(--brand-blue);
+}
+
+.btn-primary:hover,
+.project-btn:hover,
+.theme-toggle:hover {
+    background: var(--brand-blue-dark);
+}
+
+.btn-secondary {
+    color: var(--brand-blue);
+    border-color: var(--brand-blue);
+}
+
+.btn-secondary:hover {
+    background: var(--brand-blue);
+    color: var(--surface);
+}
+
+.about,
+.services,
+.portfolio,
+.contact {
+    background: var(--surface-soft);
+}
+
+.skills {
+    background: var(--surface);
+}
+
+.service-card,
+.portfolio-card,
+.contact-item {
+    background: var(--surface);
+    border-color: var(--line);
+}
+
+.skill-bar {
+    background: var(--line);
+}
+
+.skill-fill,
+.feature-icon {
+    background: var(--brand-teal);
+}
+
+.contact-item a {
+    color: var(--brand-blue);
+}
+
+.contact-item a:hover {
+    color: var(--brand-teal-dark);
+}
+
+.contact-form input,
+.contact-form textarea {
+    background: var(--surface);
+    color: var(--ink);
+    border-color: var(--line);
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: var(--brand-teal);
+    box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.12);
+}
+
+footer {
+    background: var(--footer-bg);
+    color: var(--surface);
+}
+
+.footer-left h2 {
+    color: #60A5FA;
+}
+
+.footer-left p,
+.footer-links a,
+.footer-contact p {
+    color: var(--footer-text);
+}
+
+.social-icons a:hover {
+    background: var(--brand-teal);
+    color: var(--surface);
+}
+
+/* Keep the alternate theme readable with the same blue/teal identity. */
+body.dark-mode {
+    --ink: #F8FAFC;
+    --muted: #CBD5E1;
+    --surface: #1E293B;
+    --surface-soft: #0F172A;
+    --surface-tint: #172554;
+    --line: #334155;
+    --footer-bg: #020617;
+    --footer-text: #CBD5E1;
+    background: var(--surface-soft);
+    color: var(--ink);
+}
+
+body.dark-mode nav {
+    background: #1E293B;
+    border-bottom-color: var(--line);
+}
+
+body.dark-mode .hero,
+body.dark-mode .about,
+body.dark-mode .services,
+body.dark-mode .portfolio,
+body.dark-mode .contact,
+body.dark-mode .skills {
+    background: var(--surface-soft);
+}
+
+body.dark-mode .service-card,
+body.dark-mode .portfolio-card,
+body.dark-mode .contact-item,
+body.dark-mode .skill {
+    background: var(--surface);
+    color: var(--ink);
+}
+
+body.dark-mode .hero h1,
+body.dark-mode .about-text h2,
+body.dark-mode .section-title,
+body.dark-mode .portfolio-card h3,
+body.dark-mode .contact-item p,
+body.dark-mode .skill-info,
+body.dark-mode .skill-text {
+    color: var(--ink);
+}
+
+body.dark-mode .hero p,
+body.dark-mode .about-text p,
+body.dark-mode .service-card p,
+body.dark-mode .portfolio-card p,
+body.dark-mode .contact-subtitle,
+body.dark-mode .portfolio-subtitle {
+    color: var(--muted);
+}
+
+body.dark-mode .contact-form input,
+body.dark-mode .contact-form textarea {
+    background: #0F172A;
+    color: var(--ink);
+    border-color: var(--line);
+}
+
+body.dark-mode .tools-list li {
+    background: var(--surface);
+    color: var(--ink);
+    border-color: var(--line);
+}
+
+body.dark-mode .features-list li {
+    color: var(--muted);
+}
