@@ -108,13 +108,7 @@ ul li a.active{
     font-weight:700;
 
 }
-nav ul li a.active{
 
-    color:#2563EB;
-
-    font-weight:700;
-
-}
 .hero{
     display:flex;
     justify-content:space-between;
@@ -384,12 +378,7 @@ text-align:center;
     color:#555;
     line-height:28px;
 }
-.services-container{
-    display:flex;
-    justify-content:center;
-    gap:30px;
-    flex-wrap:wrap;
-}
+
 
 .service-card{
     width:320px;
@@ -400,27 +389,12 @@ text-align:center;
     transition:.3s;
 }
 
-.service-card:hover{
-    transform:translateY(-10px);
-    box-shadow:0 20px 40px rgba(37,99,235,.2);
-}
 
-.service-card h3{
-    font-size:24px;
-    color:#2563EB;
-    margin-bottom:15px;
-}
 
-.service-card p{
-    color:#555;
-    line-height:28px;
-}
-.services-container{
-    display:flex;
-    justify-content:center;
-    gap:30px;
-    flex-wrap:wrap;
-}
+
+
+
+
 
 .service-card{
     width:320px;
@@ -431,16 +405,9 @@ text-align:center;
     transition:.3s;
 }
 
-.service-card:hover{
-    transform:translateY(-10px);
-    box-shadow:0 20px 40px rgba(37,99,235,.2);
-}
 
-.service-card h3{
-    font-size:24px;
-    color:#2563EB;
-    margin-bottom:15px;
-}
+
+
 
 .service-card p{
     font-size:17px;
@@ -1792,5 +1759,4 @@ nav ul.active{
         object-fit: contain;
         border-radius: 8px;
     }
-
-@media (max-width: 768px)
+
