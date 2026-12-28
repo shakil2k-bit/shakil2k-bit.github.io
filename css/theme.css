@@ -933,3 +933,22 @@ body.dark-mode .project-bottom > div {
         scroll-behavior: auto;
     }
 }
+
+/* Tablet hero image safeguard: keep the portrait circular at 769–992px. */
+@media (min-width: 769px) and (max-width: 992px) {
+    .hero-text {
+        max-width: 700px;
+    }
+
+    .hero-image {
+        width: min(42vw, 340px);
+        height: auto;
+        aspect-ratio: 1;
+        margin: 24px auto 0;
+    }
+
+    .about-image img {
+        width: min(100%, 340px);
+        height: auto;
+    }
+}
