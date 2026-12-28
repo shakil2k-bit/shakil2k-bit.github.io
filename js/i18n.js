@@ -119,13 +119,13 @@
     bn: {
       home: {
         nav: ["হোম", "আমার সম্পর্কে", "সেবাসমূহ", "পোর্টফোলিও", "যোগাযোগ"],
-        heroEyebrow: "হ্যালো, আমি সাকিল আহমেদ",
+        heroEyebrow: "হ্যালো, আমি শাকিল আহমেদ",
         heroTitle: "ডেটা এন্ট্রি ও এক্সেল বিশেষজ্ঞ",
         heroDescription: "আমি ব্যবসাপ্রতিষ্ঠানকে নির্ভুলভাবে ডেটা সাজাতে, পরিষ্কার করতে এবং পরিচালনা করতে সহায়তা করি। Excel, Data Entry, Data Formatting, PDF Conversion ও Web Research-এ নির্ভরযোগ্য সেবা প্রদান করি।",
         buttons: ["যোগাযোগ করুন", "📄 সিভি ডাউনলোড"],
         aboutTitle: "আমার সম্পর্কে",
         aboutParagraphs: [
-          "হ্যালো! আমি সাকিল। Excel, PDF Conversion, Web Research, Copy Paste এবং Data Collection-এ অভিজ্ঞ একজন পেশাদার Data Entry Specialist।",
+          "হ্যালো! আমি শাকিল। Excel, PDF Conversion, Web Research, Copy Paste এবং Data Collection-এ অভিজ্ঞ একজন পেশাদার Data Entry Specialist।",
           "আমি সবসময় নির্ভুল, দ্রুত ও মানসম্মত কাজ দেওয়ার ওপর গুরুত্ব দিই। ক্লায়েন্টদের সময় বাঁচানো এবং তাদের ব্যবসার উন্নতিতে সহায়তা করাই আমার লক্ষ্য।"
         ],
         contactTitle: "যোগাযোগ করুন",
@@ -165,7 +165,7 @@
         footerDescription: "Excel, PDF Conversion, Data Entry ও Web Research-এর মাধ্যমে ব্যবসাপ্রতিষ্ঠানকে সহায়তাকারী পেশাদার Data Entry Specialist।",
         quickLinks: "দ্রুত লিংক",
         footerContact: "যোগাযোগ",
-        copyright: "© ২০২৬ সাকিল পোর্টফোলিও | সর্বস্বত্ব সংরক্ষিত।"
+        copyright: "© ২০২৬ শাকিল পোর্টফোলিও | সর্বস্বত্ব সংরক্ষিত।"
       },
       projects: {
         back: "← পোর্টফোলিওতে ফিরে যান",
@@ -289,7 +289,7 @@
     setText(".footer-contact h3", t.footerContact);
     setText(".copyright", t.copyright);
     document.documentElement.lang = language === "bn" ? "bn" : "en";
-    document.title = language === "bn" ? "সাকিল আহমেদ | ডেটা এন্ট্রি ও এক্সেল বিশেষজ্ঞ" : "Sakil Ahmed | Data Entry & Excel Specialist";
+    document.title = language === "bn" ? "শাকিল আহমেদ | ডেটা এন্ট্রি ও এক্সেল বিশেষজ্ঞ" : "Sakil Ahmed | Data Entry & Excel Specialist";
   }
 
   function applyProject(language) {
@@ -303,7 +303,7 @@
     setList(".tools-list li", project.tools, "span:last-child");
     setList(".features-list li", project.features, "span:last-child");
     document.documentElement.lang = language === "bn" ? "bn" : "en";
-    document.title = project.title + (language === "bn" ? " | সাকিল আহমেদ" : " | Sakil Ahmed");
+    document.title = project.title + (language === "bn" ? " | শাকিল আহমেদ" : " | Sakil Ahmed");
   }
 
   function applyLanguage(language) {
