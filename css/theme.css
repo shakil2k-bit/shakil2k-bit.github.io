@@ -1093,7 +1093,10 @@ body.dark-mode .hero .buttons .btn-secondary {
     border-radius: 11px;
     background: var(--surface, #FFFFFF);
     color: var(--ink, #0F172A);
-    font: 600 14px/1.2 inherit;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.2;
     cursor: pointer;
     box-shadow: 0 3px 8px rgba(15, 23, 42, .06);
 }
