@@ -1219,3 +1219,70 @@ body:not([data-i18n-page="home"]) .language-control {
         min-width: 34px;
     }
 }
+
+/* Final mobile header alignment: keep the language control to the right of the theme button. */
+@media (max-width: 768px) {
+    body[data-i18n-page="home"] nav {
+        grid-template-columns: minmax(0, 1fr) 40px 82px 40px;
+        column-gap: 6px;
+    }
+
+    body[data-i18n-page="home"] nav .logo {
+        grid-column: 1;
+        min-width: 0;
+        overflow: hidden;
+        text-overflow: clip;
+        white-space: nowrap;
+        font-size: clamp(18px, 5.2vw, 23px);
+        letter-spacing: .5px;
+    }
+
+    body[data-i18n-page="home"] nav .theme-toggle {
+        grid-column: 2;
+        justify-self: end;
+    }
+
+    body[data-i18n-page="home"] nav .language-control {
+        grid-column: 3;
+        justify-self: end;
+    }
+
+    body[data-i18n-page="home"] nav .language-switcher {
+        width: 82px;
+        min-width: 82px;
+    }
+
+    body[data-i18n-page="home"] nav .menu-toggle {
+        grid-column: 4;
+        justify-self: end;
+    }
+}
+
+@media (max-width: 360px) {
+    body[data-i18n-page="home"] nav {
+        grid-template-columns: minmax(0, 1fr) 34px 68px 34px;
+        column-gap: 5px;
+        padding-left: 9px;
+        padding-right: 9px;
+    }
+
+    body[data-i18n-page="home"] nav .logo {
+        font-size: 17px;
+        letter-spacing: 0;
+    }
+
+    body[data-i18n-page="home"] nav .theme-toggle,
+    body[data-i18n-page="home"] nav .menu-toggle {
+        width: 34px;
+        height: 36px;
+        min-width: 34px;
+    }
+
+    body[data-i18n-page="home"] nav .language-switcher {
+        width: 68px;
+        min-width: 68px;
+        min-height: 36px;
+        padding: 6px 15px 6px 5px;
+        font-size: 12px;
+    }
+}
