@@ -1,7 +1,9 @@
-AOS.init({
-    duration: 1000,
-    once: true
-});
+if (typeof AOS !== "undefined") {
+    AOS.init({
+        duration: 1000,
+        once: true
+    });
+}
 
 // Mobile Menu
 const menuToggle = document.querySelector(".menu-toggle");
@@ -39,14 +41,29 @@ window.addEventListener("scroll", () => {
 
 });
 
-// Dark Mode
+// Dark Mode: restore the user's choice and keep it across portfolio pages.
 const themeToggle = document.querySelector(".theme-toggle");
+const savedTheme = localStorage.getItem("sakil-portfolio-theme");
+
+if (savedTheme === "dark") {
+    document.body.classList.add("dark-mode");
+}
+
+function updateThemeToggle() {
+    if (!themeToggle) return;
+    const isDark = document.body.classList.contains("dark-mode");
+    themeToggle.textContent = isDark ? "☀️" : "🌙";
+    themeToggle.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
+    themeToggle.setAttribute("aria-pressed", String(isDark));
+}
+
+updateThemeToggle();
 
 if (themeToggle) {
-
     themeToggle.addEventListener("click", () => {
-        document.body.classList.toggle("dark-mode");
+        const isDark = document.body.classList.toggle("dark-mode");
+        localStorage.setItem("sakil-portfolio-theme", isDark ? "dark" : "light");
+        updateThemeToggle();
     });
-
 }
 

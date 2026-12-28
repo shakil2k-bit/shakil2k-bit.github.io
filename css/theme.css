@@ -420,3 +420,71 @@ body.dark-mode .logo span {
         transform: none;
     }
 }
+
+
+/* Step 5 — Complete and persistent dark mode across the homepage and project pages. */
+body.dark-mode .hero {
+    background: linear-gradient(120deg, #0F172A 0%, #111827 58%, #102A2A 100%);
+}
+
+body.dark-mode .hero h2,
+body.dark-mode .service-card h3,
+body.dark-mode .contact-item h3,
+body.dark-mode .contact-item a,
+body.dark-mode .project-title,
+body.dark-mode .project-content h2 {
+    color: #60A5FA;
+}
+
+body.dark-mode .contact-item a:hover {
+    color: #5EEAD4;
+}
+
+body.dark-mode .contact-form input::placeholder,
+body.dark-mode .contact-form textarea::placeholder {
+    color: #94A3B8;
+}
+
+body.dark-mode .project-content p,
+body.dark-mode .features-list li {
+    color: var(--muted);
+}
+
+body.dark-mode .tools-list li {
+    background: var(--surface);
+    color: var(--ink);
+    border-color: var(--line);
+}
+
+body.dark-mode .project-bottom > div {
+    border-top-color: var(--line);
+}
+
+.theme-toggle {
+    border: 0;
+    padding: 0;
+    line-height: 1;
+    font-family: inherit;
+}
+
+.theme-toggle:focus-visible {
+    outline: 3px solid var(--brand-teal);
+    outline-offset: 3px;
+}
+
+.page-theme-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1000;
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .page-theme-toggle {
+        top: 14px;
+        right: 14px;
+        width: 42px;
+        height: 42px;
+    }
+}
