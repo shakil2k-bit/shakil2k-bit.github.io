@@ -1,6 +1,7 @@
 if (typeof AOS !== "undefined") {
+    const prefersReducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     AOS.init({
-        duration: 1000,
+        duration: prefersReducedMotion ? 0 : 1000,
         once: true
     });
 }
