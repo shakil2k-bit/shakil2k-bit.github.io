@@ -926,6 +926,10 @@ body.dark-mode .project-bottom > div {
         width: 36px;
         height: 36px;
     }
+
+    nav .theme-toggle {
+        flex-basis: 36px;
+    }
 }
 
 @media (prefers-reduced-motion: reduce) {
