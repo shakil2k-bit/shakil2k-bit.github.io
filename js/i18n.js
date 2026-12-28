@@ -308,6 +308,14 @@
 
   function applyLanguage(language) {
     if (!translations[language]) language = "en";
+    const logo = document.querySelector(".logo");
+    if (logo) {
+      if (language === "bn") {
+        logo.textContent = "শাকিল আহমেদ";
+      } else {
+        logo.replaceChildren(document.createTextNode("Sakil "), Object.assign(document.createElement("span"), { textContent: "Ahmed" }));
+      }
+    }
     if (isHome) applyHome(language);
     else applyProject(language);
     languageSelects.forEach(select => { select.value = language; });
