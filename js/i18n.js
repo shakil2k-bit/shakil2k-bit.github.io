@@ -248,7 +248,7 @@
     const elements = Array.from(document.querySelectorAll(selector));
     elements.forEach((element, index) => {
       if (values[index] === undefined) return;
-      const target = childSelector ? element.querySelector(childSelector) : element;
+      const target = childSelector ? (element.querySelector(childSelector) || element) : element;
       if (target) target.textContent = values[index];
     });
   }
