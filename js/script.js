@@ -5,13 +5,36 @@ if (typeof AOS !== "undefined") {
     });
 }
 
-// Mobile Menu
+// Accessible mobile navigation
 const menuToggle = document.querySelector(".menu-toggle");
-const navMenu = document.querySelector("nav ul");
+const navMenu = document.querySelector("#primary-navigation");
 
-if (menuToggle) {
+if (menuToggle && navMenu) {
+    const closeMenu = () => {
+        navMenu.classList.remove("active");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Open navigation menu");
+        menuToggle.textContent = "☰";
+    };
+
     menuToggle.addEventListener("click", () => {
-        navMenu.classList.toggle("active");
+        const isOpen = menuToggle.getAttribute("aria-expanded") !== "true";
+        navMenu.classList.toggle("active", isOpen);
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
+        menuToggle.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
+        menuToggle.textContent = isOpen ? "×" : "☰";
+    });
+
+    navMenu.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", closeMenu);
+    });
+
+    document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") closeMenu();
+    });
+
+    window.addEventListener("resize", () => {
+        if (window.innerWidth > 768) closeMenu();
     });
 }
 
