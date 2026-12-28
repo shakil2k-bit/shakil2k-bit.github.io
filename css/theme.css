@@ -1409,3 +1409,37 @@ body:not([data-i18n-page="home"]) .language-control {
         font-size: 15px;
     }
 }
+
+
+/* Logo typography refinement — increase the brand name size without changing header layout. */
+@media (min-width: 1101px) {
+    body[data-i18n-page="home"] nav .logo {
+        font-size: clamp(38px, 3.3vw, 46px);
+        line-height: 1.12;
+        font-weight: 800;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1100px) {
+    body[data-i18n-page="home"] nav .logo {
+        font-size: clamp(34px, 4vw, 42px);
+        line-height: 1.12;
+        font-weight: 800;
+    }
+}
+
+@media (max-width: 768px) {
+    body[data-i18n-page="home"] nav .logo {
+        font-size: clamp(20px, 5.8vw, 24px);
+        line-height: 1.12;
+        font-weight: 800;
+    }
+}
+
+@media (max-width: 360px) {
+    body[data-i18n-page="home"] nav .logo {
+        font-size: 19px;
+        line-height: 1.1;
+        letter-spacing: 0;
+    }
+}
