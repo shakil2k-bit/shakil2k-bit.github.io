@@ -956,3 +956,10 @@ body.dark-mode .project-bottom > div {
         height: auto;
     }
 }
+
+/* Mobile refinement — avoid showing the same profile photo twice in sequence. */
+@media (max-width: 768px) {
+    .about-image {
+        display: none;
+    }
+}
