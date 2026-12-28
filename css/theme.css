@@ -963,3 +963,116 @@ body.dark-mode .project-bottom > div {
         display: none;
     }
 }
+
+
+/* Step 8 — clearer, client-focused Hero presentation. */
+.hero-text {
+    max-width: 650px;
+}
+
+.hero-eyebrow {
+    margin: 0 0 12px;
+    color: var(--brand-teal) !important;
+    font-size: 16px !important;
+    font-weight: 700;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    max-width: 620px;
+    font-size: clamp(36px, 4.2vw, 56px);
+    line-height: 1.12;
+    letter-spacing: -0.035em;
+}
+
+.hero .hero-description {
+    max-width: 560px;
+    margin-top: 20px;
+    font-size: 18px;
+    line-height: 1.75;
+}
+
+.hero .buttons {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px;
+    margin-top: 28px;
+}
+
+.hero .buttons a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 50px;
+    padding: 12px 22px;
+    border: 2px solid var(--brand-blue);
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.3;
+    text-decoration: none;
+    transition: transform .25s ease, box-shadow .25s ease, background .25s ease;
+}
+
+.hero .buttons a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 9px 20px rgba(37, 99, 235, .18);
+}
+
+.hero .buttons .btn-secondary {
+    background: transparent;
+    color: var(--brand-blue);
+}
+
+body.dark-mode .hero .buttons .btn-secondary {
+    color: #93C5FD;
+    border-color: #60A5FA;
+}
+
+@media (max-width: 768px) {
+    .hero-text {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .hero-eyebrow {
+        font-size: 14px !important;
+    }
+
+    .hero h1 {
+        max-width: 100%;
+        font-size: clamp(32px, 8vw, 42px);
+        line-height: 1.15;
+    }
+
+    .hero .hero-description {
+        max-width: 560px;
+        margin: 16px auto 0;
+        font-size: 16px;
+        line-height: 1.65;
+    }
+
+    .hero .buttons {
+        justify-content: center;
+        margin-top: 24px;
+    }
+
+    .hero .buttons a {
+        min-height: 46px;
+        padding: 11px 17px;
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 360px) {
+    .hero .buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero .buttons a {
+        width: 100%;
+    }
+}
