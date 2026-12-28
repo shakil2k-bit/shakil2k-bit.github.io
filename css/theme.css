@@ -1141,14 +1141,43 @@ body:not([data-i18n-page="home"]) .language-control {
 
 @media (max-width: 768px) {
     body[data-i18n-page="home"] nav {
-        grid-template-columns: minmax(0, 1fr) 82px 40px 40px;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 78px 40px 40px;
+        align-items: center;
+        column-gap: 8px;
+        width: 100%;
+        padding: 10px 14px;
+    }
+
+    body[data-i18n-page="home"] nav .logo {
+        min-width: 0;
+        white-space: nowrap;
+        font-size: clamp(20px, 5.5vw, 25px);
+        letter-spacing: 1px;
+    }
+
+    body[data-i18n-page="home"] nav .language-control {
+        grid-column: 2;
+        justify-self: end;
     }
 
     body[data-i18n-page="home"] nav .language-switcher {
-        min-width: 76px;
+        box-sizing: border-box;
+        width: 78px;
+        min-width: 78px;
         min-height: 40px;
-        padding-left: 8px;
-        padding-right: 22px;
+        padding: 8px 20px 8px 7px;
+        font-size: 13px;
+    }
+
+    body[data-i18n-page="home"] nav .theme-toggle {
+        grid-column: 3;
+        justify-self: end;
+    }
+
+    body[data-i18n-page="home"] nav .menu-toggle {
+        grid-column: 4;
+        justify-self: end;
     }
 
     body:not([data-i18n-page="home"]) .language-control {
@@ -1163,21 +1192,30 @@ body:not([data-i18n-page="home"]) .language-control {
 
 @media (max-width: 360px) {
     body[data-i18n-page="home"] nav {
-        grid-template-columns: minmax(0, 1fr) 72px 36px 36px;
-        gap: 5px;
-        padding-left: 10px;
-        padding-right: 10px;
+        grid-template-columns: minmax(0, 1fr) 68px 34px 34px;
+        column-gap: 5px;
+        padding-left: 9px;
+        padding-right: 9px;
     }
 
     body[data-i18n-page="home"] nav .logo {
-        font-size: 23px;
+        font-size: 19px;
+        letter-spacing: .5px;
     }
 
     body[data-i18n-page="home"] nav .language-switcher {
+        width: 68px;
         min-width: 68px;
         min-height: 36px;
         font-size: 12px;
-        padding-left: 6px;
-        padding-right: 18px;
+        padding-left: 5px;
+        padding-right: 17px;
+    }
+
+    body[data-i18n-page="home"] nav .theme-toggle,
+    body[data-i18n-page="home"] nav .menu-toggle {
+        width: 34px;
+        height: 36px;
+        min-width: 34px;
     }
 }
